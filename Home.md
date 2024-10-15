@@ -832,11 +832,10 @@ You can use this unrendered markdown to include in your documentation.
 <img width="633" alt="Screenshot 2024-10-14 at 17 38 29" src="https://github.com/user-attachments/assets/64f3ff6d-9f16-4d55-9e63-811a4ab57eac">
 
 ## GUI mockups
-<img width="960" alt="Screenshot 2024-10-14 at 23 37 33" src="https://github.com/user-attachments/assets/47a09247-3e5b-4d5a-be59-4a5f4264b4f7">
+<img width="914" alt="Screenshot 2024-10-15 at 15 20 05" src="https://github.com/user-attachments/assets/64ce0a45-366d-45ee-87fd-806126abcf29">
 
+<img width="1293" alt="Screenshot 2024-10-15 at 15 34 33" src="https://github.com/user-attachments/assets/4cad5215-6802-42ed-a323-eb5dd18eca5a">
 
-
-<img width="960" alt="Screenshot 2024-10-14 at 23 38 00" src="https://github.com/user-attachments/assets/6abb8015-f75d-435a-bf6b-a7476e86d35e">
 
 
 ## Environment Design
